@@ -1,6 +1,6 @@
 The converter `onnx2bnn` now simply marks convolutions whose weights are binary (i.e. +1/-1) as binary convolutions. 
 
-However, binary convolutions are not supported natively by training frameworks (e.g., TensorFlow Lite, PyTorch, MXNet). When implementing correct and dabnn-compatible binary convolutions by self, there are some things needed attention:
+However, binary convolutions are not supported natively by training frameworks (e.g., TensorFlow Lite, PyTorch, MXNet). To implement correct and dabnn-compatible binary convolutions by self, there are some things needed attention:
 
 1. The input of binary convolutions should only be +1/-1, but the padding value of convolution is 0.
 
