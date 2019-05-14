@@ -1,4 +1,4 @@
-The converter `onnx2bnn` now simply marks convolutions whose weights are binary (+1/-1) as binary convolutions. 
+The converter `onnx2bnn` now simply marks convolutions whose weights are binary (i.e. +1/-1) as binary convolutions. 
 
 However, binary convolutions are not supported natively by training frameworks (e.g., TensorFlow Lite, PyTorch, MXNet). When implementing correct and dabnn-compatible binary convolutions by self, there are some things needed attention:
 
