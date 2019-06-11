@@ -1,6 +1,6 @@
 ### Train and export a dabnn-compatible ONNX model
 
-binary convolutions are not supported natively by training frameworks (e.g., TensorFlow Lite, PyTorch, MXNet). To implement correct and dabnn-compatible binary convolutions by self, there are some things needed attention:
+binary convolutions are not supported natively by training frameworks (e.g., TensorFlow, PyTorch, MXNet). To implement correct and dabnn-compatible binary convolutions by self, there are some things needed attention:
 
 1. The input of binary convolutions should only be +1/-1, but the padding value of convolution is 0.
 
