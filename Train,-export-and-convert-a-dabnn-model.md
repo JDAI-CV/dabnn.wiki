@@ -6,7 +6,7 @@ binary convolutions are not supported natively by training frameworks (e.g., Ten
 
 2. PyTorch doesn't support export ONNX sign operator (until [my PR](https://github.com/pytorch/pytorch/pull/20470) gets merged and published in a new release)
 
-Therefore, we provide a ["standard" PyTorch implementation](https://gist.github.com/daquexian/7db1e7f1e0a92ab13ac1ad028233a9eb) which produces a correct result and compatible with dabnn. The implementations TensorFlow, MXNet and other training frameworks should be similar. 
+Therefore, we provide a ["standard" PyTorch implementation](https://gist.github.com/daquexian/7db1e7f1e0a92ab13ac1ad028233a9eb) which is compatible with dabnn and produces a correct result. The implementations TensorFlow, MXNet and other training frameworks should be similar. 
 
 ### Convert ONNX to dabnn
 
